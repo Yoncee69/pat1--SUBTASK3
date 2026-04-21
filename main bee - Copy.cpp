@@ -20,6 +20,7 @@ int main(){
             n = n / 2;
             i++;
         }
+     // PRINT BINARY
         cout << "Binary: ";
         for (int j = i;j >= 0; j--)
             cout << bin[j];
