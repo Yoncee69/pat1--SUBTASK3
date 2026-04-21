@@ -25,6 +25,7 @@ int main(){
         for (int j = i;j >= 0; j--)
             cout << bin[j];
     }
+    // BINARY TO DECIMAL
         else if (choice == 2){
             string bin;
             int decimal = 0, base = 1;
