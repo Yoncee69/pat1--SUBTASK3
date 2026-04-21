@@ -4,7 +4,7 @@ using namespace std;
 
 int main(){
     int choice;
-
+    // DISPLAY MENU TO USER
     cout << "1.Decimal to Binary\n";
     cout << "2.Binary to Decimal\n";
     cout << "Enter choice: ";
