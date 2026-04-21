@@ -14,7 +14,7 @@ int main(){
         int n , bin [32] , i = 0;
         cout << "Enter decimal: ";
         cin >>n;
-
+     // SHORT DIVISION METHOD
         while (n > 0){
             bin[i] = n % 2;
             n = n / 2;
