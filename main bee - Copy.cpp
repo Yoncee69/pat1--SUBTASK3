@@ -9,7 +9,7 @@ int main(){
     cout << "2.Binary to Decimal\n";
     cout << "Enter choice: ";
     cin >> choice;
-
+    // DECIMAL TO BINARY
     if (choice ==1){
         int n , bin [32] , i = 0;
         cout << "Enter decimal: ";
